@@ -20,3 +20,5 @@
 輸出範例
 
 `1110000N1M21100N112M100N0012321N1101MM1NM101221`
+
+https://docs.google.com/forms/d/e/1FAIpQLSc-kIjda8MWgGEmH6XLVKXUOdksMNx4JPrrTuCyASlnfwPcNg/viewform
