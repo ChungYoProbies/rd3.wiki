@@ -24,3 +24,7 @@
 ###作答網址
 
 https://docs.google.com/forms/d/e/1FAIpQLSc-kIjda8MWgGEmH6XLVKXUOdksMNx4JPrrTuCyASlnfwPcNg/viewform
+
+###已通過名單
+
+https://docs.google.com/document/d/1jQ2cwjREPU_INb0Dz1m2l37gep-Curq8C7dXLTAuyIo/edit
