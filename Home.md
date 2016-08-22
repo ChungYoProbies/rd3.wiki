@@ -28,3 +28,15 @@ https://docs.google.com/forms/d/e/1FAIpQLSc-kIjda8MWgGEmH6XLVKXUOdksMNx4JPrrTuCy
 ###已通過名單
 
 https://docs.google.com/document/d/1jQ2cwjREPU_INb0Dz1m2l37gep-Curq8C7dXLTAuyIo/edit
+
+###進階題
+
+試著製作一個60X50的地圖產生程式，並**`隨機`**產生1200個地雷，並且每次產生可以在一秒內產生完。
+
+###作答網址
+
+https://docs.google.com/forms/d/1-MNJ9Y7WmW5oW0_NFXTXbgsJx52n9maYfqdAWc_j2Q8/edit
+
+###已通過名單
+
+https://docs.google.com/document/d/1jQ2cwjREPU_INb0Dz1m2l37gep-Curq8C7dXLTAuyIo/edit
